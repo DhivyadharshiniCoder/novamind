@@ -1,0 +1,22 @@
+# UI
+streamlit==1.35.0
+
+# NLP - HuggingFace
+transformers==4.41.0
+torch==2.3.0
+sentencepiece==0.2.0
+accelerate==0.30.0
+
+# PDF Processing
+pypdf2==3.0.1
+langchain==0.2.1
+langchain-community==0.2.1
+
+# Vector Store
+faiss-cpu==1.8.0
+
+# Embeddings
+sentence-transformers==3.0.0
+
+# Utilities
+python-dotenv==1.0.1
